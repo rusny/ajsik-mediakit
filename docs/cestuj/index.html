@@ -1,0 +1,6 @@
+<!doctype html><html lang="sk"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Cestuj</title><style>body{font:18px system-ui;max-width:30rem;margin:12vh auto;padding:24px;background:#fff7e2;color:#241816}a{display:block;margin:12px 0;color:#a42228}</style><h1>Stiahnuť Cestuj</h1><a id="android" href="https://play.google.com/store/apps/details?id=sk.cestuj.app&amp;hl=sk">Google Play</a><a id="apple" href="https://apps.apple.com/sk/app/cestuj-vlakom-zadarmo/id6831925378">App Store</a><script>
+const ua = navigator.userAgent;
+const android = /Android/i.test(ua);
+const apple = /iPhone|iPad|iPod/i.test(ua) || (/Macintosh/i.test(ua) && navigator.maxTouchPoints > 1);
+if (android || apple) location.replace(document.getElementById(android ? 'android' : 'apple').href);
+</script></html>
